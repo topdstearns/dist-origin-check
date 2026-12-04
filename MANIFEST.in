@@ -1,0 +1,2 @@
+include examples/verify_public.py
+include tests/test_audit.py

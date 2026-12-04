@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dist-origin-check"
+version = "0.1.0"
+description = "Detect recorded local file origins in built Python wheels and conda packages"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["backports.zstd>=1.0; python_version < '3.14'"]
+
+[project.urls]
+Source = "https://github.com/topdstearns/dist-origin-check"
+Issues = "https://github.com/topdstearns/dist-origin-check/issues"
+
+[project.scripts]
+dist-origin-check = "dist_origin_check.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
